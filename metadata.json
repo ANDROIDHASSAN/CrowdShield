@@ -1,0 +1,5 @@
+{
+  "name": "CrowdShield",
+  "description": "An AI-powered platform to help manage mega-gatherings by analyzing uploaded video footage for crowd density, heatmaps, predictive alerts, and disaster detection.",
+  "requestFramePermissions": []
+}
